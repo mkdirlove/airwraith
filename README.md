@@ -19,8 +19,8 @@ AirWraith is a Python 3 wireless auditing toolkit for Linux and rooted Termux en
 ## Installation
 
 ```bash
-git clone https://github.com/mkdirlove/WI-TOOLKIT.git
-cd WI-TOOLKIT
+git clone https://github.com/mkdirlove/airwraith.git
+cd airwraith
 chmod +x install.sh
 ./install.sh
 ```
