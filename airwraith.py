@@ -98,8 +98,8 @@ def offline_bruteforce() -> None:
 def install_update() -> None:
     clear_screen()
     print("This tool is available for Unix/Linux-like systems.")
-    os.system("git clone https://github.com/mkdirlove/WI-TOOLKIT.git")
-    os.system("cd WI-TOOLKIT && sudo bash ./update.sh")
+    os.system("git clone https://github.com/mkdirlove/airwraith.git")
+    os.system("cd airwraith && sudo bash ./update.sh")
 
 
 def main() -> None:
